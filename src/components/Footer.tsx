@@ -128,6 +128,19 @@ export function Footer({ onOpenHuidGuide }: FooterProps) {
           <p>© {new Date().getFullYear()} {BRAND_INFO.name} Fine Jewellers. All rights reserved.</p>
           <p>Digital Showroom • BIS Hallmarked &amp; HUID Verified</p>
         </div>
+
+        <div className="mt-4 text-center text-[11px] text-[#faf7f2]/65">
+          This website is a{' '}
+          <a
+            href="https://skyonitsolutions.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-semibold text-[#e5c77a] underline decoration-[#c9a24d]/50 underline-offset-4 transition-colors hover:text-[#faf7f2]"
+          >
+            SKYON IT SOLUTIONS
+          </a>{' '}
+          demo website for jewellery shops &amp; showrooms.
+        </div>
       </div>
     </footer>
   );
