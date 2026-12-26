@@ -29,6 +29,15 @@ export function AppointmentModal({
   initialState,
   onClose,
 }: AppointmentModalProps) {
+  if (!isOpen) return null;
+
+  return <AppointmentModalDialog initialState={initialState} onClose={onClose} />;
+}
+
+function AppointmentModalDialog({
+  initialState,
+  onClose,
+}: Omit<AppointmentModalProps, 'isOpen'>) {
   const todayStr = getTodayDateString();
   const [name, setName] = useState('');
   const [phone, setPhone] = useState('');
@@ -43,17 +52,6 @@ export function AppointmentModal({
   const [submittedRef, setSubmittedRef] = useState<string | null>(null);
 
   useEffect(() => {
-    if (isOpen) {
-      setVisitType(initialState?.visitType || 'In-Store Visit');
-      setInterestCategory(initialState?.interestCategory || 'Bridal');
-      setPreferredDate(getTodayDateString());
-      setPreferredSlot(SHOWROOM_SLOTS[2]);
-      setSubmittedRef(null);
-    }
-  }, [isOpen, initialState]);
-
-  useEffect(() => {
-    if (!isOpen) return;
     const prevOverflow = document.body.style.overflow;
     document.body.style.overflow = 'hidden';
 
@@ -65,9 +63,7 @@ export function AppointmentModal({
       document.body.style.overflow = prevOverflow;
       window.removeEventListener('keydown', handleKeyDown);
     };
-  }, [isOpen, onClose]);
-
-  if (!isOpen) return null;
+  }, [onClose]);
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();

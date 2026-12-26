@@ -2,6 +2,8 @@ import { MessageCircle } from 'lucide-react';
 import { BRAND_INFO, getWhatsAppUrl } from '../data/showroomData';
 import { HiranyaCrest } from './Header';
 
+const CURRENT_YEAR = new Date().getFullYear();
+
 interface FooterProps {
   onOpenHuidGuide: () => void;
 }
@@ -125,7 +127,7 @@ export function Footer({ onOpenHuidGuide }: FooterProps) {
         </div>
 
         <div className="mt-12 flex flex-col items-center justify-between gap-3 border-t border-[#c9a24d]/20 pt-6 text-[11px] text-[#faf7f2]/60 sm:flex-row">
-          <p>© {new Date().getFullYear()} {BRAND_INFO.name} Fine Jewellers. All rights reserved.</p>
+          <p>© {CURRENT_YEAR} {BRAND_INFO.name} Fine Jewellers. All rights reserved.</p>
           <p>Digital Showroom • BIS Hallmarked &amp; HUID Verified</p>
         </div>
 
