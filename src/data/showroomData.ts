@@ -77,6 +77,8 @@ export const LIVE_METAL_RATES: MetalRate[] = [
   },
 ];
 
+const assetUrl = (path: string) => `${import.meta.env.BASE_URL}${path}`;
+
 export const SIGNATURE_COLLECTIONS: SignatureCollection[] = [
   {
     id: 'bridal-edit',
@@ -84,7 +86,7 @@ export const SIGNATURE_COLLECTIONS: SignatureCollection[] = [
     subtitle: 'Jadau & Polki',
     description:
       'Hand-strung uncut Polki and Bikaneri Meenakari heirlooms curated for modern maharanis.',
-    image: '/images/col-bridal.jpg',
+    image: assetUrl('images/col-bridal.jpg'),
     targetCategory: 'Necklaces',
   },
   {
@@ -93,7 +95,7 @@ export const SIGNATURE_COLLECTIONS: SignatureCollection[] = [
     subtitle: '22K Nakshi Gold',
     description:
       'Sculptural 22K BIS hallmarked gold inspired by royal courts and sacred temple motifs.',
-    image: '/images/col-heritage-gold.jpg',
+    image: assetUrl('images/col-heritage-gold.jpg'),
     targetCategory: 'Earrings',
   },
   {
@@ -102,7 +104,7 @@ export const SIGNATURE_COLLECTIONS: SignatureCollection[] = [
     subtitle: 'Natural Solitaires',
     description:
       'Ethically sourced natural diamonds set in architectural 18K champagne and rose gold.',
-    image: '/images/col-diamonds.jpg',
+    image: assetUrl('images/col-diamonds.jpg'),
     targetCategory: 'Rings',
   },
 ];
@@ -126,7 +128,7 @@ export const LOOKBOOK_PIECES: LookbookPiece[] = [
     certification: 'BIS Hallmarked • HUID Verified',
     craftsmanshipNote:
       'Handcrafted over 240 karigar hours with Basra-inspired pearl drops and reverse meenakari.',
-    image: '/images/piece-necklace-kundan.jpg',
+    image: assetUrl('images/piece-necklace-kundan.jpg'),
   },
   {
     id: 'hr-nck-02',
@@ -138,7 +140,7 @@ export const LOOKBOOK_PIECES: LookbookPiece[] = [
     certification: 'IGI Certified • HUID Verified',
     craftsmanshipNote:
       'Graduated natural round and marquise diamonds articulated for fluid drape.',
-    image: '/images/piece-necklace-diamond.jpg',
+    image: assetUrl('images/piece-necklace-diamond.jpg'),
   },
   {
     id: 'hr-ear-01',
@@ -150,7 +152,7 @@ export const LOOKBOOK_PIECES: LookbookPiece[] = [
     certification: 'BIS Hallmarked • HUID Verified',
     craftsmanshipNote:
       'Deep repoussé temple carving finished with hand-woven gold ghungroo clusters.',
-    image: '/images/piece-earrings-jhumka.jpg',
+    image: assetUrl('images/piece-earrings-jhumka.jpg'),
   },
   {
     id: 'hr-rng-01',
@@ -162,7 +164,7 @@ export const LOOKBOOK_PIECES: LookbookPiece[] = [
     certification: 'IGI Dossier • Laser Inscribed',
     craftsmanshipNote:
       'A radiant cushion-cut centre stone elevated by a whisper-thin pavé gallery.',
-    image: '/images/piece-ring-solitaire.jpg',
+    image: assetUrl('images/piece-ring-solitaire.jpg'),
   },
   {
     id: 'hr-rng-02',
@@ -174,7 +176,7 @@ export const LOOKBOOK_PIECES: LookbookPiece[] = [
     certification: 'BIS Hallmarked • HUID Verified',
     craftsmanshipNote:
       'Sculpted rawa granulation surrounds a luminous table-cut polki diamond.',
-    image: '/images/piece-ring-polki.jpg',
+    image: assetUrl('images/piece-ring-polki.jpg'),
   },
   {
     id: 'hr-slv-01',
@@ -186,6 +188,6 @@ export const LOOKBOOK_PIECES: LookbookPiece[] = [
     certification: 'BIS 925 Silver Purity Certified',
     craftsmanshipNote:
       'Hand-chased sacred iconography seated on a double-lotus pedestal for home altars.',
-    image: '/images/piece-silver-ganesha.jpg',
+    image: assetUrl('images/piece-silver-ganesha.jpg'),
   },
 ];

@@ -10,7 +10,7 @@ export function HeroBanner({ onBookPrivateViewing }: HeroBannerProps) {
       <div className="relative flex min-h-[560px] items-center sm:min-h-[640px] lg:min-h-[700px]">
         {/* Full-bleed Hero Photography */}
         <img
-          src="/images/hero-bridal.jpg"
+          src={`${import.meta.env.BASE_URL}images/hero-bridal.jpg`}
           alt="Hiranya bridal polki kundan necklace editorial portrait"
           className="absolute inset-0 h-full w-full object-cover object-center lg:object-right"
         />

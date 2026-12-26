@@ -74,7 +74,7 @@ export function HeritageBanner({ onBookAppointment }: HeritageBannerProps) {
         {/* Right: Macro Craftsmanship Photography with Inset Architectural Frame */}
         <div className="relative min-h-[400px] overflow-hidden bg-[#2c0f12] lg:min-h-full">
           <img
-            src="/images/craftsmanship-karigar.jpg"
+            src={`${import.meta.env.BASE_URL}images/craftsmanship-karigar.jpg`}
             alt="Master Indian karigar setting kundan into 22K gold filigree"
             loading="lazy"
             className="h-full w-full object-cover transition-transform duration-700 hover:scale-[1.03]"
